@@ -1,0 +1,6 @@
+scikit-learn
+scipy
+networkx
+matplotlib
+dotmap
+pyyaml
