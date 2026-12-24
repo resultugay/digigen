@@ -49,4 +49,3 @@ Since training does not take much time, you can play around these values and vis
 
 ## Reproducibility
 - For Protein, only change train epoch of Node2Vec to 600, and use p=1, q=0.5
-- For others, use 
